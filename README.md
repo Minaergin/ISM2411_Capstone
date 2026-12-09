@@ -16,3 +16,7 @@ Small-Business Loan Portfolio Analysis using Python, pandas, and Matplotlib.
 ## AI Disclosure
 
 ChatGPT was used for assistance with pandas and Matplotlib syntax, coding, and debugging. I wrote my own business questions and developed my findings and report by myself, with AI assistance in refining, grammar, and formatting.
+
+## Presentation Video
+
+[Watch my ISM2411 Capstone Presentation](https://www.youtube.com/watch?v=3zKFzwTigiM)
